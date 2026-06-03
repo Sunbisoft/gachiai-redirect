@@ -1,6 +1,7 @@
 export const metadata = {
   title: "This page has moved",
   robots: { index: false, follow: false },
+  icons: { icon: "/logo.png" },
 };
 
 export default function RootLayout({ children }) {

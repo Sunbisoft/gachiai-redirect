@@ -33,6 +33,14 @@ export default function RedirectNotice() {
         textAlign: "center",
       }}
     >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/logo.png"
+        alt="Logo"
+        width={64}
+        height={64}
+        style={{ display: "block", margin: "0 auto 20px" }}
+      />
       <h1 style={{ fontSize: 22, fontWeight: 600, margin: "0 0 12px" }}>
         This page has moved
       </h1>
