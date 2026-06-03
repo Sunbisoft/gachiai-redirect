@@ -1,0 +1,5 @@
+# Firebase App Hosting backend config.
+# Add the wildcard domain (*.gachiai.site) in the backend's Settings tab.
+runConfig:
+  minInstances: 0
+  maxInstances: 2
